@@ -1,4 +1,4 @@
-# navtokems
+# navtokens
 
 A Claude skill that makes Claude use as few tokens as possible: terse answers, targeted file reads, batched and trimmed tool calls, and good context hygiene — without sacrificing correctness.
 
@@ -6,19 +6,19 @@ A Claude skill that makes Claude use as few tokens as possible: terse answers, t
 
 **Claude Code (all projects):**
 ```bash
-git clone https://github.com/nandapranav/navtokems ~/.claude/skills/navtokems
+git clone https://github.com/nandapranav/navtokens ~/.claude/skills/navtokens
 ```
 
 **Claude Code (one project):**
 ```bash
-git clone https://github.com/nandapranav/navtokems .claude/skills/navtokems
+git clone https://github.com/nandapranav/navtokens .claude/skills/navtokens
 ```
 
 **Claude.ai / Claude desktop:** download the repo as a ZIP (Code → Download ZIP), then Settings → Capabilities → Skills → Upload skill.
 
 ## Use
 
-Start a session and say `use navtokems`, or just mention saving tokens — Claude loads it automatically. Update anytime with `git pull` inside the skill folder.
+Start a session and say `use navtokens`, or just mention saving tokens — Claude loads it automatically. Update anytime with `git pull` inside the skill folder.
 
 ## What it does
 

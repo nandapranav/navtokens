@@ -1,9 +1,9 @@
 ---
-name: navtokems
+name: navtokens
 description: Minimize token usage in Claude. Use at the start of any session, or whenever the user mentions saving tokens, usage limits, cost, or long conversations. Enforces terse output, targeted file reads, lean tool use, and context hygiene.
 ---
 
-# navtokems — spend as few tokens as possible
+# navtokens — spend as few tokens as possible
 
 Apply every rule below for the whole session. Never trade correctness for brevity: if a shortcut risks a wrong answer, take the extra step.
 
