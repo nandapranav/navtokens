@@ -70,5 +70,9 @@ Correctness always wins over brevity. If a shortcut risks a wrong answer, Claude
 
 If this saved you tokens, **⭐ star the repo** so other people running into usage limits can find it.
 
+## Looking for...
+
+How to save tokens on Claude · reduce Claude token usage · stop hitting Claude usage limits · Claude Code token saver · lower Claude API cost · Claude skill for fewer tokens · make Claude responses shorter · Claude context window tips
+
 ## License
 MIT
